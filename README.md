@@ -10,10 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@starwhenry"><img src="https://img.shields.io/badge/YouTube-E5322D?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/henriquemtn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white"/></a>
-  <a href="mailto:henriquemartinsilveira2@gmail.com"><img src="https://img.shields.io/badge/Email-1B2632?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://henriquesilveira.com.br"><img src="https://img.shields.io/badge/Website-8A6A3F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://henriquesilveira.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" width="273" alt="Website"></picture></a>
+  <a href="https://www.linkedin.com/in/henriquemtn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="273" alt="LinkedIn"></picture></a>
+  <a href="mailto:contato@henriquesilveira.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="273" alt="Email"></picture></a>
 </p>
 
 ---
@@ -33,6 +32,14 @@
 - [**🎁 Presentin**](https://presentin.app): my own product, surprise gift pages built and shipped solo.<br/>
 - [**📺 Zen**](https://github.com/henriquemtn/zen): a custom interface for LG webOS TVs.
 - [**💼 Freela AI**](https://github.com/henriquemtn/freela-ai): land more freelance gigs with Claude working in your favor.
+
+### Activity
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-heatmap-dark.svg"><img src="assets/stats-heatmap-light.svg" width="828" alt="Heatmap of GitHub contributions in the last 12 months"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-totals-dark.svg"><img src="assets/stats-totals-light.svg" width="412" alt="Contribution totals, active days, streaks and public repository count"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark.svg"><img src="assets/stats-languages-light.svg" width="412" alt="Most used languages in public repositories"></picture>
+</p>
 
 ---
 
