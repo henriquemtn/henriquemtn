@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.png" alt="Henrique Silveira, Software Engineer. AI, payments and products built from zero." width="100%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Henrique Silveira, software engineer. Payments, AI and products built from zero." width="100%"></picture></p>
 
 <p align="center">
   <em>🎓 Software Engineering · Brazil</em>
