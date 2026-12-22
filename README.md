@@ -1,13 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Henrique Silveira, software engineer. Payments, AI and products built from zero." width="100%"></picture></p>
-
-<p align="center">
-  <em>🎓 Software Engineering · Brazil</em>
-</p>
-
-<p align="center">
-  <code>TypeScript</code> • <code>Golang</code> • <code>React</code> • <code>Python</code> • <code>Django</code><br/>
-  <code>AWS</code> • <code>GCP</code> • <code>Docker</code> • <code>PostgreSQL</code> • <code>LLMs</code>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bridge-dark.svg"><img src="assets/bridge-light.svg" alt="Henrique Silveira, software engineer. Payments, AI and products built from zero." width="100%"></picture></p>
 
 <p align="center">
   <a href="https://henriquesilveira.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" width="273" alt="Website"></picture></a>
